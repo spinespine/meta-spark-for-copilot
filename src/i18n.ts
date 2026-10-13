@@ -8,6 +8,9 @@ function isZh(): boolean {
 type Translations = Record<string, string>;
 
 const zh: Translations = {
+	'model.muse-wonder-1.0.detail': '前沿编程与 Agent 工作，1M 上下文',
+	'model.muse-wonder-1.0.tooltip':
+		'Muse Wonder 1.0，面向复杂编程与长程 Agent 任务；支持图片输入及 max 推理。',
 	'model.1.3.detail': 'Agentic 编程，1M 上下文，原生视觉',
 	'model.1.3.tooltip': 'Muse Spark 1.3，面向 Agentic 工作流与编程，1M 上下文，支持 max 推理。',
 	'model.1.3-contributor.detail': '优惠档位，1M 上下文，原生视觉',
@@ -39,7 +42,7 @@ const zh: Translations = {
 	'thinking.none': '最小',
 	'thinking.none.desc': '最快响应',
 	'thinking.max': '最大',
-	'thinking.max.desc': '超出 xhigh 的扩展推理（仅 1.3 标准档）',
+	'thinking.max.desc': '超出 xhigh 的扩展推理（Muse Wonder 与 Muse Spark 1.3 标准档）',
 	'vision.proxyUsing': '视觉：{0}',
 	'vision.notFound': '未找到视觉模型 "{0}"',
 	'vision.unavailable': '无可用视觉模型，图片已忽略。',
@@ -87,8 +90,12 @@ const zh: Translations = {
 };
 
 const en: Translations = {
+	'model.muse-wonder-1.0.detail': 'Frontier coding and agentic work, 1M context',
+	'model.muse-wonder-1.0.tooltip':
+		'Muse Wonder 1.0 for complex coding and long-running agent tasks; supports image input and max reasoning.',
 	'model.1.3.detail': 'Agentic coding, 1M context, native vision',
-	'model.1.3.tooltip': 'Muse Spark 1.3 for agentic workflows and coding, 1M context, up to max reasoning.',
+	'model.1.3.tooltip':
+		'Muse Spark 1.3 for agentic workflows and coding, 1M context, up to max reasoning.',
 	'model.1.3-contributor.detail': 'Discounted tier, 1M context, native vision',
 	'model.1.3-contributor.tooltip':
 		'Muse Spark 1.3 Contributor tier at discounted pricing; prompts may be used for training.',
@@ -125,7 +132,8 @@ const en: Translations = {
 	'thinking.none': 'Minimal',
 	'thinking.none.desc': 'Fastest',
 	'thinking.max': 'Max',
-	'thinking.max.desc': 'Extended reasoning beyond xhigh (Muse Spark 1.3 Standard tier)',
+	'thinking.max.desc':
+		'Extended reasoning beyond xhigh (Muse Wonder and Muse Spark 1.3 Standard tier)',
 	'vision.proxyUsing': 'Vision: {0}',
 	'vision.notFound': 'Vision model "{0}" not found',
 	'vision.unavailable': 'No vision models available, image(s) ignored',

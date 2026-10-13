@@ -1,9 +1,9 @@
 {
   "name": "meta-spark-for-copilot",
-  "displayName": "Muse Spark 1.3 for Copilot Chat",
-  "description": "Add Meta Muse Spark 1.3 (plus 1.2 and 1.1) as a model provider in GitHub Copilot Chat. 1M context window with native image, video, and PDF understanding. Standard and discounted Contributor tiers. Reasoning effort from minimal to max. Bring your own Meta API key.",
+  "displayName": "Meta Muse Models for Copilot Chat",
+  "description": "Add Meta Muse Wonder and Muse Spark models to GitHub Copilot Chat. 1M context, image input, agent tools, and reasoning effort. Bring your own Meta API key.",
   "icon": "resources/icon.png",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "publisher": "LukeSpine",
   "license": "MIT",
   "repository": {
@@ -26,6 +26,8 @@
   "keywords": [
     "meta",
     "meta ai",
+    "muse wonder",
+    "muse wonder 1.0",
     "muse spark",
     "muse spark 1.3",
     "muse spark 1.2",
@@ -149,6 +151,7 @@
         "meta-spark-copilot.modelIdOverrides": {
           "type": "object",
           "default": {
+            "muse-wonder-1.0": "muse-wonder-1.0",
             "muse-spark-1.1": "muse-spark-1.1",
             "muse-spark-1.2": "muse-spark-1.2",
             "muse-spark-1.2-contributor": "muse-spark-1.2-contributor",
@@ -158,6 +161,10 @@
           "description": "%meta-spark.config.modelIdOverrides.description%",
           "additionalProperties": false,
           "properties": {
+            "muse-wonder-1.0": {
+              "type": "string",
+              "description": "%meta-spark.config.modelIdOverrides.muse-wonder-1.0.description%"
+            },
             "muse-spark-1.1": {
               "type": "string",
               "description": "%meta-spark.config.modelIdOverrides.muse-spark-1.1.description%"

@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.2.0
+
+### Features
+
+- **Muse Wonder 1.0** (`muse-wonder-1.0`) added to the Copilot Chat model picker. Meta's preview model has a 1,048,576-token context window, image input, tool calling, and reasoning effort through `max`.
+- Wonder Model API pricing documented: $4.00 / 1M input, $0.20 / 1M cached input, and $20.00 / 1M output; Standard mode only, with 3,000 RPM / 4M TPM per team.
+- Extension display name updated to **Meta Muse Models for Copilot Chat** to cover both Wonder and Spark.
+- Documentation now clarifies that the provider forwards text and images, not the API's video, audio, or PDF inputs. Muse Wonder Full remains unavailable through Model API and is not exposed in this extension.
+- Updated Muse Spark Contributor rate limits to 150 RPM / 3M TPM per team per Meta's current documentation.
+
+### Notes
+
+- Additive feature release; all existing Muse Spark model IDs and settings remain unchanged.
+- Meta does not publish a separate numeric Muse Wonder output-token maximum. Its API enforces the model-dependent output limit within the shared context window.
+
 ## 2.1.0
 
 ### Features

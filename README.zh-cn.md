@@ -1,4 +1,4 @@
-# Muse Spark 1.3 for Copilot Chat
+# Meta Muse Models for Copilot Chat
 
 <p align="center">
   <!-- marketplace-readme:remove-start -->
@@ -14,7 +14,7 @@
   简体中文
 </p>
 
-**在 Copilot Chat 模型选择器中直接使用 Muse Spark 1.3（以及 1.2、1.1 与折扣贡献者档位）——原生视觉、推理强度控制与 Agent 工具。**
+**在 Copilot Chat 模型选择器中使用 Meta Muse Wonder 与 Muse Spark 模型——支持图片输入、推理强度控制与 Agent 工具。**
 
 <p align="center">
   <img src="resources/screenshots/01-picker.png" alt="Muse Spark 出现在 Copilot Chat 模型选择器中" width="800">
@@ -23,18 +23,19 @@
 ## 为什么选这个扩展？
 
 - **不是替换 Copilot，而是增强它。** 没有新的侧边栏，没有新的聊天界面。只是在你已经在用的模型选择器中多了一个选项。
-- **Agent 模式、工具调用、Instructions、MCP、Skills——全部正常运作。** Copilot 的完整能力栈，现在跑在 Meta Spark 上。
-- **原生视觉。** 把截图、图表、照片拖进聊天，Muse Spark 可直接理解（单次最多 50 张图，无需代理）。
+- **Agent 模式、工具调用、Instructions、MCP、Skills——全部正常运作。** Copilot 的完整能力栈，现在跑在 Meta Muse 模型上。
+- **原生视觉。** 把截图、图表、照片拖进聊天，Muse Wonder 与 Muse Spark 可直接理解（单次最多 50 张图，无需代理）。
 - **需自行提供 API Key，直接向 Meta 付费。** 你的 API Key（`LLM...`），你的账单，你的速率限制。密钥通过 SecretStorage 存入系统密钥链。
 
 ## 功能特性
 
-### 模型选择器中的 Muse Spark 1.3
+### 模型选择器中的 Muse Wonder 与 Muse Spark
+- `muse-wonder-1.0` —— 前沿编程与长程 Agent 任务，1,048,576-token 上下文，支持 `max` 推理（预览版）
 - `muse-spark-1.3` —— 最新检查点，针对 Agentic 工作流调优，编程能力较 1.2 提升
 - `muse-spark-1.3-contributor` —— 同一检查点的贡献者档位，价格大幅优惠（提示词可能用于训练）
 - `muse-spark-1.2` / `muse-spark-1.1` —— 更早检查点，继续支持
 
-全部支持 1,048,576 上下文、131,072 最大输出，多模态输入（文本/图片/视频/PDF），文本输出。音频输入请使用 1.2（1.3 音频支持尚未完全就绪）。可在对话中途切换模型，不丢失聊天历史。
+Meta API 支持 Wonder/Spark 的文本、图片、视频、音频与 PDF 输入；但本扩展目前只转发文本和图片内容。Muse Wonder Full 仅可通过符合条件的 Muse Code 订阅使用，Meta Model API 不提供该模型，因此不会出现在本扩展的模型选择器中。可在对话中途切换已列出的模型，不丢失聊天历史。
 
 ### 原生视觉
 将图片拖入聊天后，会以 base64 data URL 形式作为 `image_url` 内容发送。无需代理，无需额外配置。
@@ -44,7 +45,7 @@
 </p>
 
 ### 推理强度控制
-完整支持 `reasoning_effort`：`minimal`（最快）、`low`、`medium`（均衡，默认）、`high`（深度）、`xhigh`，以及 `max`（仅 `muse-spark-1.3` 标准档）。通过 Copilot Chat 模型选择器菜单设置。注意：Meta API 不支持 `none`，会映射为 `minimal`。
+支持 `reasoning_effort`：`minimal`（最快）、`low`、`medium`（均衡，默认）、`high`（深度）、`xhigh`，以及 `max`（Muse Wonder 与 `muse-spark-1.3` 标准档）。通过 Copilot Chat 模型选择器菜单设置。注意：Meta API 不支持 `none`，会映射为 `minimal`。
 
 ### 继承全部 Copilot 能力
 Agent 模式、工具调用（文件编辑、终端等）、自定义 Instructions、MCP、Skills——因为本扩展实现了 `vscode.LanguageModelChatProvider`。
@@ -70,7 +71,7 @@ Agent 模式、工具调用（文件编辑、终端等）、自定义 Instructio
 
 1. 命令面板（`Cmd/Ctrl+Shift+P`）运行 **Meta Spark: 设置 API Key**
 2. 粘贴你的 Meta API Key（`LLM...`）
-3. 打开 Copilot Chat，选择 **Muse Spark 1.3**
+3. 打开 Copilot Chat，选择 **Muse Wonder** 或 Muse Spark 模型
 
 ## 设置项
 
@@ -84,19 +85,26 @@ Agent 模式、工具调用（文件编辑、终端等）、自定义 Instructio
 
 ## 定价
 
-**标准档位**（`muse-spark-1.1`、`muse-spark-1.2`、`muse-spark-1.3`）
+**Muse Wonder**（`muse-wonder-1.0`，仅标准模式）
+
+- 输入 $4.00 / 1M，缓存输入 $0.20 / 1M，输出 $20.00 / 1M
+- 速率限制：3000 RPM / 4M TPM（按团队）
+- 上下文窗口为 1,048,576 tokens，由输入与输出共享。Meta 未公布独立的最大输出 token 数；实际限制由 API 按模型执行。
+- 标准模式的内容不会用于训练 Meta 模型。Wonder 当前为预览版，API 可用性可能因国家/地区而异。
+
+**Muse Spark 标准档位**（`muse-spark-1.1`、`muse-spark-1.2`、`muse-spark-1.3`）
 
 - 输入 $1.25 / 1M，缓存输入 $0.15 / 1M，输出 $4.25 / 1M。无长上下文溢价。
 - 速率限制：3000 RPM / 4M TPM（按团队）
 - `max` 推理强度仅限 `muse-spark-1.3`（标准档）
 
-**贡献者档位**（`muse-spark-1.2-contributor`、`muse-spark-1.3-contributor`）
+**Muse Spark 贡献者档位**（`muse-spark-1.2-contributor`、`muse-spark-1.3-contributor`）
 
 - 输入 $0.10 / 1M，缓存输入 $0.002 / 1M，输出 $0.20 / 1M
-- 速率限制：100 RPM / 3M TPM（按团队）
+- 速率限制：150 RPM / 3M TPM（按团队）
 - 你的提示词与补全内容可能被用于训练未来的 Meta 模型
 
-详见 [Meta 定价](https://dev.meta.ai/docs/getting-started/pricing-rate-limits)。
+详见 [Meta 定价与速率限制](https://dev.meta.ai/docs/pricing-rate-limits)及[模型可用性](https://dev.meta.ai/docs/models)。
 
 ## 错误处理
 
@@ -134,7 +142,7 @@ npm run package
 
 - 版本为手动管理。扩展版本号位于 `package.json`（`version`）。完整指南见 `docs/RELEASE.md`。
 - 新增模型检查点 / 档位 / 能力等（相当于 `feat:`）提升**次版本**；设置或模型 ID 的破坏性变更提升**主版本**；小修复（相当于 `fix:`）提升**修订版本**。
-- 本次为 **2.1.0**（次版本）：新增 Muse Spark 1.3、1.3 贡献者档位与 `max` 推理强度，不破坏既有模型或设置。
+- 本次为 **2.2.0**（次版本）：新增 Muse Wonder 1.0，不破坏既有模型 ID 或设置。
 - 发布流程：提升 `package.json` 中的 `version`，在 `CHANGELOG.md` 添加条目，运行 `npm run package` 构建并测试，再用 `vsce` / `ovsx` 发布并在 GitHub 打上发布标签。
 
 ## 许可证

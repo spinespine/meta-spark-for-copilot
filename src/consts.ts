@@ -23,6 +23,29 @@ export const WALKTHROUGH_ID = 'LukeSpine.meta-spark-for-copilot#metaGettingStart
 
 export const MODELS: ModelDefinition[] = [
 	{
+		id: 'muse-wonder-1.0',
+		name: 'Muse Wonder',
+		family: 'meta',
+		version: '1.0',
+		detail: 'Frontier coding and agentic work, 1M context',
+		maxInputTokens: 1048576,
+		// Meta documents a 1,048,576-token shared context window but no separate
+		// Wonder output maximum. VS Code requires a numeric output limit; the API
+		// enforces its actual model-dependent maximum (and shared context budget).
+		maxOutputTokens: 1048576,
+		capabilities: {
+			toolCalling: META_TOOLS_LIMIT,
+			imageInput: true,
+			thinking: true,
+		},
+		requiresThinkingParam: false,
+		supportsMaxReasoningEffort: true,
+		pricing: {
+			USD: { input: 4.0, cachedInput: 0.2, output: 20.0 },
+		},
+		priceCategory: 'high',
+	},
+	{
 		id: 'muse-spark-1.3',
 		name: 'Muse Spark 1.3',
 		family: 'meta',

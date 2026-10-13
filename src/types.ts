@@ -142,7 +142,8 @@ export interface ModelDefinition {
 	requiresThinkingParam: boolean;
 	/**
 	 * Model supports the `max` reasoning effort level.
-	 * Muse Spark 1.3 on the Standard tier only; not available on Contributor-tier models.
+	 * Meta currently documents Muse Wonder and Standard-tier Muse Spark 1.3; it is
+	 * not available on Muse Spark 1.3 Contributor.
 	 */
 	supportsMaxReasoningEffort?: boolean;
 	pricing?: Readonly<Record<PricingCurrency, ModelPricing>>;
