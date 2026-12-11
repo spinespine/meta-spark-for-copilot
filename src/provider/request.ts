@@ -87,7 +87,7 @@ export async function prepareChatRequest({
 	);
 	const forceMinimalThinking =
 		shouldForceMinimalThinking(requestKind) && isOfficialMetaBaseUrl(baseUrl);
-	// Meta supports `max` on Muse Wonder and Standard-tier muse-spark-1.3.
+	// Meta supports `max` on Muse Wonder, Muse Ember, and Standard-tier muse-spark-1.3.
 	// Clamp it to `xhigh` for models that do not support it.
 	const thinkingEffort = forceMinimalThinking
 		? 'minimal'

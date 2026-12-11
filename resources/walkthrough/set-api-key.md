@@ -1,4 +1,4 @@
-Meta Muse Models for Copilot Chat uses your own Meta Model API key to make Muse Wonder and Muse Spark models available in the model picker.
+Meta Muse Models for Copilot Chat uses your own Meta Model API key to make Muse Wonder, Muse Spark, and Muse Ember models available in the model picker.
 
 Paste it once, then update or remove it later from the Command Palette.
 

@@ -6,7 +6,7 @@
   "meta-spark.command.showLogs": "Meta Spark: Show Logs",
   "meta-spark.command.openRequestDumpsFolder": "Meta Spark: Open Request Dumps Folder",
   "meta-spark.walkthrough.title": "Meta Muse Models for Copilot Chat",
-  "meta-spark.walkthrough.description": "Set up Muse Wonder and Muse Spark models in Copilot Chat.",
+  "meta-spark.walkthrough.description": "Set up Muse Wonder, Muse Spark, and Muse Ember models in Copilot Chat.",
   "meta-spark.walkthrough.setApiKey.title": "Set your Meta API key",
   "meta-spark.walkthrough.setApiKey.description": "[Get an API key](command:meta-spark.getApiKey) from dev.meta.ai.\n[Set API Key](command:meta-spark.setApiKey)",
   "meta-spark.walkthrough.showModels.title": "Show Meta models",
@@ -31,5 +31,7 @@
   "meta-spark.config.modelIdOverrides.muse-spark-1.2.description": "API model ID for Muse Spark 1.2",
   "meta-spark.config.modelIdOverrides.muse-spark-1.2-contributor.description": "API model ID for Muse Spark 1.2 (Contributor tier)",
   "meta-spark.config.modelIdOverrides.muse-spark-1.3.description": "API model ID for Muse Spark 1.3",
-  "meta-spark.config.modelIdOverrides.muse-spark-1.3-contributor.description": "API model ID for Muse Spark 1.3 (Contributor tier)"
+  "meta-spark.config.modelIdOverrides.muse-spark-1.3-contributor.description": "API model ID for Muse Spark 1.3 (Contributor tier)",
+  "meta-spark.config.modelIdOverrides.muse-ember-1.1.description": "API model ID for Muse Ember 1.1",
+  "meta-spark.config.modelIdOverrides.muse-ember-1.0.description": "API model ID for Muse Ember 1.0"
 }

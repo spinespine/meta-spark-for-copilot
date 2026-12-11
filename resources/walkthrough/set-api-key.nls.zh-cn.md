@@ -1,4 +1,4 @@
-Meta Muse Models for Copilot Chat 使用你自己的 Meta Model API Key，让 Muse Wonder 与 Muse Spark 模型出现在模型选择器中。
+Meta Muse Models for Copilot Chat 使用你自己的 Meta Model API Key，让 Muse Wonder、Muse Spark 与 Muse Ember 模型出现在模型选择器中。
 
 只需粘贴一次，之后可通过命令面板更新或移除。
 

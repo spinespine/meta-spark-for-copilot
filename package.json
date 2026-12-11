@@ -1,9 +1,9 @@
 {
   "name": "meta-spark-for-copilot",
   "displayName": "Meta Muse Models for Copilot Chat",
-  "description": "Add Meta Muse Wonder and Muse Spark models to GitHub Copilot Chat. 1M context, image input, agent tools, and reasoning effort. Bring your own Meta API key.",
+  "description": "Add Meta Muse Wonder, Muse Spark, and Muse Ember models to GitHub Copilot Chat. 1M context, image input, agent tools, and reasoning effort. Bring your own Meta API key.",
   "icon": "resources/icon.png",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "publisher": "LukeSpine",
   "license": "MIT",
   "repository": {
@@ -31,6 +31,8 @@
     "muse spark",
     "muse spark 1.3",
     "muse spark 1.2",
+    "muse ember",
+    "muse ember 1.1",
     "llama",
     "multimodal",
     "copilot",
@@ -156,7 +158,9 @@
             "muse-spark-1.2": "muse-spark-1.2",
             "muse-spark-1.2-contributor": "muse-spark-1.2-contributor",
             "muse-spark-1.3": "muse-spark-1.3",
-            "muse-spark-1.3-contributor": "muse-spark-1.3-contributor"
+            "muse-spark-1.3-contributor": "muse-spark-1.3-contributor",
+            "muse-ember-1.1": "muse-ember-1.1",
+            "muse-ember-1.0": "muse-ember-1.0"
           },
           "description": "%meta-spark.config.modelIdOverrides.description%",
           "additionalProperties": false,
@@ -184,6 +188,14 @@
             "muse-spark-1.3-contributor": {
               "type": "string",
               "description": "%meta-spark.config.modelIdOverrides.muse-spark-1.3-contributor.description%"
+            },
+            "muse-ember-1.1": {
+              "type": "string",
+              "description": "%meta-spark.config.modelIdOverrides.muse-ember-1.1.description%"
+            },
+            "muse-ember-1.0": {
+              "type": "string",
+              "description": "%meta-spark.config.modelIdOverrides.muse-ember-1.0.description%"
             }
           }
         },

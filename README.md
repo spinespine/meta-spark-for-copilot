@@ -4,7 +4,7 @@
 [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=LukeSpine.meta-spark-for-copilot) · [Open VSX](https://open-vsx.org/extension/LukeSpine/meta-spark-for-copilot) · [Releases](https://github.com/spinespine/meta-spark-for-copilot/releases)
 <!-- marketplace-readme:remove-end -->
 
-Adds **Muse Wonder** and **Muse Spark** models to the Copilot Chat model picker. Uses your Meta Model API key (BYOK).
+Adds **Muse Wonder**, **Muse Spark**, and **Muse Ember** models to the Copilot Chat model picker. Uses your Meta Model API key (BYOK).
 
 ## Features
 
@@ -12,11 +12,13 @@ Adds **Muse Wonder** and **Muse Spark** models to the Copilot Chat model picker.
 - Model `muse-spark-1.3` (1,048,576 context, 131,072 max output) — latest Spark checkpoint, tuned for agentic workflows
 - Model `muse-spark-1.3-contributor` — same checkpoint, heavily discounted Contributor tier
 - Model `muse-spark-1.2` / `muse-spark-1.1` — earlier checkpoints, still supported
+- Model `muse-ember-1.1` (1,048,576 context, 524,288 max output) — efficient execution model for sub-agents, tool calls, routing, and high-volume tasks
+- Model `muse-ember-1.0` — original Ember checkpoint; input over 200K tokens bills at long-context rates
 - Text and image input through this extension; native image parts are sent as base64 `image_url` content (no proxy)
-- Reasoning effort: `minimal`, `low`, `medium` (default), `high`, `xhigh`, and `max` (Muse Wonder and Standard-tier `muse-spark-1.3`)
+- Reasoning effort: `minimal`, `low`, `medium` (default), `high`, `xhigh`, and `max` (Muse Wonder, Muse Ember, and Standard-tier `muse-spark-1.3`)
 - Works with Copilot agent mode, tools, instructions, MCP, and skills via `LanguageModelChatProvider`
 
-Meta's API supports additional Wonder/Spark modalities such as video, audio, and PDF, but this extension currently forwards text and image parts only. **Muse Wonder Full** is available through eligible Muse Code subscriptions, not through Meta Model API, so it cannot be selected in this extension.
+Meta's API supports additional Wonder/Spark/Ember modalities such as video, audio, and PDF, but this extension currently forwards text and image parts only. **Muse Wonder Full** is available through eligible Muse Code subscriptions, not through Meta Model API, so it cannot be selected in this extension. Muse Image, Muse Voice Transcribe, and Segment Anything are separate non-chat endpoints and are not exposed here.
 
 ## Requirements
 
@@ -28,7 +30,7 @@ Meta's API supports additional Wonder/Spark modalities such as video, audio, and
 
 1. Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=LukeSpine.meta-spark-for-copilot) or [Open VSX](https://open-vsx.org/extension/LukeSpine/meta-spark-for-copilot)
 2. Command Palette → **Meta Spark: Set API Key**
-3. Open Copilot Chat and select **Muse Wonder** or a Muse Spark model
+3. Open Copilot Chat and select **Muse Wonder**, a Muse Spark model, or a Muse Ember model
 
 ## Configuration
 
@@ -60,6 +62,13 @@ Muse Spark Contributor tier (`muse-spark-1.2-contributor`, `muse-spark-1.3-contr
 - Pricing: $0.10 / 1M input, $0.002 / 1M cached input, $0.20 / 1M output
 - Rate limits: 150 RPM / 3M TPM per team
 - Your prompts and completions may be used to train future Meta models
+
+Muse Ember (`muse-ember-1.1`, `muse-ember-1.0`, Standard mode only):
+
+- Muse Ember 1.1: $0.07 / 1M input, $0.002 / 1M cached input, $0.35 / 1M output; 150 RPM / 3M TPM per team. Meta is currently offering it free through December 15, 2026.
+- Muse Ember 1.0: $0.10 / 1M input, $0.004 / 1M cached input, $0.50 / 1M output up to 200K input tokens; over 200K input tokens, the whole request bills at $0.30 / $0.012 / $1.50. 3,000 RPM / 4M TPM per team.
+- Muse Ember 1.1 has no long-context premium. Both versions support reasoning effort from `minimal` to `max`.
+- Contributor mode is not available for Muse Ember on Model API.
 
 See [Meta pricing and rate limits](https://dev.meta.ai/docs/pricing-rate-limits) and [model availability](https://dev.meta.ai/docs/models).
 
@@ -101,7 +110,7 @@ The output lands in `dist/`.
 
 - Versioning is manual. The extension version lives in `package.json` (`version`). See `docs/RELEASE.md` for the full guide.
 - `feat:`-sized additions (new model checkpoints, new tiers, new capabilities) bump the **minor** version. Breaking changes to settings or model IDs bump the **major** version. `fix:`-sized changes bump the **patch** version.
-- This release is **2.2.0** (minor): it adds Muse Wonder 1.0 without breaking existing model IDs or settings.
+- This release is **2.3.0** (minor): it adds Muse Ember 1.1 and 1.0 without breaking existing model IDs or settings.
 - To release: bump `version` in `package.json`, add a `CHANGELOG.md` entry, build and test (`npm run package`), then publish with `vsce` / `ovsx` and tag the release on GitHub.
 
 ## License

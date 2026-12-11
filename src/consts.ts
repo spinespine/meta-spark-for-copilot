@@ -141,4 +141,46 @@ export const MODELS: ModelDefinition[] = [
 		},
 		priceCategory: 'low',
 	},
+	{
+		id: 'muse-ember-1.1',
+		name: 'Muse Ember 1.1',
+		family: 'meta',
+		version: '1.1',
+		detail: 'Efficient agent execution, 1M context, native vision',
+		maxInputTokens: 1048576,
+		maxOutputTokens: 524288,
+		capabilities: {
+			toolCalling: META_TOOLS_LIMIT,
+			imageInput: true,
+			thinking: true,
+		},
+		requiresThinkingParam: false,
+		supportsMaxReasoningEffort: true,
+		pricing: {
+			USD: { input: 0.07, cachedInput: 0.002, output: 0.35 },
+		},
+		priceCategory: 'low',
+	},
+	{
+		id: 'muse-ember-1.0',
+		name: 'Muse Ember 1.0',
+		family: 'meta',
+		version: '1.0',
+		detail: 'Efficient agent execution, 1M context, native vision',
+		maxInputTokens: 1048576,
+		maxOutputTokens: 524288,
+		capabilities: {
+			toolCalling: META_TOOLS_LIMIT,
+			imageInput: true,
+			thinking: true,
+		},
+		requiresThinkingParam: false,
+		supportsMaxReasoningEffort: true,
+		// Base tier (up to 200K input tokens). Requests above that are billed at
+		// Meta's long-context rates, which the picker's single cost cannot express.
+		pricing: {
+			USD: { input: 0.1, cachedInput: 0.004, output: 0.5 },
+		},
+		priceCategory: 'low',
+	},
 ];

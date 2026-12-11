@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.3.0
+
+### Features
+
+- **Muse Ember 1.1** (`muse-ember-1.1`) added to the Copilot Chat model picker. Meta's efficient execution model has a 1,048,576-token context, 524,288-token max output, image input, tool calling, and reasoning effort through `max`.
+- **Muse Ember 1.0** (`muse-ember-1.0`) added — the original Ember checkpoint, with the same context, output, and reasoning capabilities.
+- Model ID overrides now cover all eight model IDs, including `muse-ember-1.1` and `muse-ember-1.0`.
+- Ember pricing documented: 1.1 at $0.07 / 1M input, $0.002 / 1M cached input, and $0.35 / 1M output with no long-context premium; 1.0 at $0.10 / $0.004 / $0.50 up to 200K input tokens, with long-context rates above that.
+
+### Notes
+
+- Additive minor release (2.3.0); all existing model IDs and settings remain unchanged.
+- Muse Ember is Standard mode only; Contributor mode is not available for Ember on Model API.
+- Meta is currently offering `muse-ember-1.1` free through December 15, 2026. The picker shows the standard list price that applies afterward.
+- Muse Image, Muse Voice Transcribe, SAM, and the open-weight models are not text chat models, so they are not exposed by this provider.
+
 ## 2.2.0
 
 ### Features

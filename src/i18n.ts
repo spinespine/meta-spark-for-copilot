@@ -21,6 +21,12 @@ const zh: Translations = {
 	'model.1.2-contributor.tooltip': 'Muse Spark 1.2 贡献者档位，价格更低，提示词可能用于模型训练。',
 	'model.muse-spark-1.1.detail': 'Agentic 编程，1M 上下文，原生视觉',
 	'model.muse-spark-1.1.tooltip': 'Muse Spark 1.1，面向 Agentic 编程，1M 上下文，原生视觉支持。',
+	'model.muse-ember-1.1.detail': '高效 Agent 执行，1M 上下文，原生视觉',
+	'model.muse-ember-1.1.tooltip':
+		'Muse Ember 1.1，适合子 Agent、工具调用与批量任务，支持达 max 的推理强度。',
+	'model.muse-ember-1.0.detail': '高效 Agent 执行，1M 上下文，原生视觉',
+	'model.muse-ember-1.0.tooltip':
+		'Muse Ember 1.0，初代高效执行模型；输入超过 200K tokens 时按长上下文价格计费。',
 	'auth.apiKeyRequiredDetail': '请先配置 API Key',
 	'auth.prompt': '请输入 Meta API Key，格式为 LLM...，可在 https://dev.meta.ai/ 获取。',
 	'auth.placeholder': 'LLM...',
@@ -42,7 +48,7 @@ const zh: Translations = {
 	'thinking.none': '最小',
 	'thinking.none.desc': '最快响应',
 	'thinking.max': '最大',
-	'thinking.max.desc': '超出 xhigh 的扩展推理（Muse Wonder 与 Muse Spark 1.3 标准档）',
+	'thinking.max.desc': '超出 xhigh 的扩展推理（Muse Wonder、Muse Ember 与 Muse Spark 1.3 标准档）',
 	'vision.proxyUsing': '视觉：{0}',
 	'vision.notFound': '未找到视觉模型 "{0}"',
 	'vision.unavailable': '无可用视觉模型，图片已忽略。',
@@ -106,6 +112,12 @@ const en: Translations = {
 		'Muse Spark 1.2 Contributor tier at discounted pricing; prompts may be used for training.',
 	'model.muse-spark-1.1.detail': 'Agentic coding, 1M context, native vision',
 	'model.muse-spark-1.1.tooltip': 'Muse Spark 1.1 for agentic coding, 1M context, native vision.',
+	'model.muse-ember-1.1.detail': 'Efficient agent execution, 1M context, native vision',
+	'model.muse-ember-1.1.tooltip':
+		'Muse Ember 1.1 for sub-agents, tool calls, and high-volume tasks, with reasoning up to max.',
+	'model.muse-ember-1.0.detail': 'Efficient agent execution, 1M context, native vision',
+	'model.muse-ember-1.0.tooltip':
+		'Muse Ember 1.0, the original execution model; input over 200K tokens bills at long-context rates.',
 	'model.flash.detail': 'Fast, general-purpose model',
 	'model.pro.detail': 'Most capable reasoning model',
 	'model.flash.tooltip': 'Fast model.',
@@ -133,7 +145,7 @@ const en: Translations = {
 	'thinking.none.desc': 'Fastest',
 	'thinking.max': 'Max',
 	'thinking.max.desc':
-		'Extended reasoning beyond xhigh (Muse Wonder and Muse Spark 1.3 Standard tier)',
+		'Extended reasoning beyond xhigh (Muse Wonder, Muse Ember, and Muse Spark 1.3 Standard tier)',
 	'vision.proxyUsing': 'Vision: {0}',
 	'vision.notFound': 'Vision model "{0}" not found',
 	'vision.unavailable': 'No vision models available, image(s) ignored',

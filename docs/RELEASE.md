@@ -1,6 +1,6 @@
 # Build & Versioning Guide
 
-This document explains how to build the extension and how versioning works. The current Muse Wonder and Muse Spark release ships as **2.2.0** (minor).
+This document explains how to build the extension and how versioning works. The current Muse Wonder, Muse Spark, and Muse Ember release ships as **2.3.0** (minor).
 
 ## Prerequisites
 
@@ -85,7 +85,7 @@ Versioning is manual. The extension version lives in `package.json` (`version`).
 
 ### This release
 
-Muse Wonder 1.0 ships as **2.2.0** (minor): it adds the `muse-wonder-1.0` model ID and `max` reasoning support without changing existing model IDs or settings.
+Muse Ember 1.1 and 1.0 ship as **2.3.0** (minor): they add the `muse-ember-1.1` and `muse-ember-1.0` model IDs without changing existing model IDs or settings.
 
 ## When to bump major
 
