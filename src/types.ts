@@ -143,8 +143,8 @@ export interface ModelDefinition {
 	/**
 	 * Model supports the `max` reasoning effort level.
 	 * Meta currently documents Muse Wonder, both Muse Ember versions, and
-	 * Standard-tier Muse Spark 1.3; it is not available on Muse Spark 1.3
-	 * Contributor, 1.2, or 1.1.
+	 * Standard-tier Muse Spark 1.3; it is not available on Muse Spark 1.2
+	 * or 1.1.
 	 */
 	supportsMaxReasoningEffort?: boolean;
 	pricing?: Readonly<Record<PricingCurrency, ModelPricing>>;
