@@ -58,7 +58,7 @@ Muse Spark Standard tier (`muse-spark-1.1`, `muse-spark-1.2`, `muse-spark-1.3`):
 
 Muse Ember (`muse-ember-1.1`, `muse-ember-1.0`, Standard mode only):
 
-- Muse Ember 1.1: $0.07 / 1M input, $0.002 / 1M cached input, $0.35 / 1M output; 150 RPM / 3M TPM per team. Meta is currently offering it free through December 15, 2026.
+- Muse Ember 1.1: $0.07 / 1M input, $0.002 / 1M cached input, $0.35 / 1M output; 3,000 RPM / 4M TPM per team.
 - Muse Ember 1.0: $0.10 / 1M input, $0.004 / 1M cached input, $0.50 / 1M output up to 200K input tokens; over 200K input tokens, the whole request bills at $0.30 / $0.012 / $1.50. 3,000 RPM / 4M TPM per team.
 - Muse Ember 1.1 has no long-context premium. Both versions support reasoning effort from `minimal` to `max`.
 

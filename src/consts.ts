@@ -138,11 +138,5 @@ export const MODELS: ModelDefinition[] = [
 		},
 		requiresThinkingParam: false,
 		supportsMaxReasoningEffort: true,
-		// Base tier (up to 200K input tokens). Requests above that are billed at
-		// Meta's long-context rates, which the picker's single cost cannot express.
-		pricing: {
-			USD: { input: 0.1, cachedInput: 0.004, output: 0.5 },
-		},
-		priceCategory: 'low',
 	},
 ];

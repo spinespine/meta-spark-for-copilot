@@ -22,7 +22,7 @@ const zh: Translations = {
 		'Muse Ember 1.1，适合子 Agent、工具调用与批量任务，支持达 max 的推理强度。',
 	'model.muse-ember-1.0.detail': '高效 Agent 执行，1M 上下文，原生视觉',
 	'model.muse-ember-1.0.tooltip':
-		'Muse Ember 1.0，初代高效执行模型；输入超过 200K tokens 时按长上下文价格计费。',
+		'Muse Ember 1.0，初代高效执行模型；输入超过 200K tokens 时，整个请求按较高的长上下文价格计费。',
 	'auth.apiKeyRequiredDetail': '请先配置 API Key',
 	'auth.prompt': '请输入 Meta API Key，格式为 LLM...，可在 https://dev.meta.ai/ 获取。',
 	'auth.placeholder': 'LLM...',
@@ -107,7 +107,7 @@ const en: Translations = {
 		'Muse Ember 1.1 for sub-agents, tool calls, and high-volume tasks, with reasoning up to max.',
 	'model.muse-ember-1.0.detail': 'Efficient agent execution, 1M context, native vision',
 	'model.muse-ember-1.0.tooltip':
-		'Muse Ember 1.0, the original execution model; input over 200K tokens bills at long-context rates.',
+		'Muse Ember 1.0, the original execution model; input over 200K tokens bills the entire request at higher long-context rates.',
 	'model.flash.detail': 'Fast, general-purpose model',
 	'model.pro.detail': 'Most capable reasoning model',
 	'model.flash.tooltip': 'Fast model.',
