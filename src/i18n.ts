@@ -13,12 +13,8 @@ const zh: Translations = {
 		'Muse Wonder 1.0，面向复杂编程与长程 Agent 任务；支持图片输入及 max 推理。',
 	'model.1.3.detail': 'Agentic 编程，1M 上下文，原生视觉',
 	'model.1.3.tooltip': 'Muse Spark 1.3，面向 Agentic 工作流与编程，1M 上下文，支持 max 推理。',
-	'model.1.3-contributor.detail': '优惠档位，1M 上下文，原生视觉',
-	'model.1.3-contributor.tooltip': 'Muse Spark 1.3 贡献者档位，价格更低，提示词可能用于模型训练。',
 	'model.1.2.detail': 'Agentic 编程，1M 上下文，原生视觉',
 	'model.1.2.tooltip': 'Muse Spark 1.2，面向 Agentic 编程，1M 上下文，原生视觉支持。',
-	'model.1.2-contributor.detail': '优惠档位，1M 上下文，原生视觉',
-	'model.1.2-contributor.tooltip': 'Muse Spark 1.2 贡献者档位，价格更低，提示词可能用于模型训练。',
 	'model.muse-spark-1.1.detail': 'Agentic 编程，1M 上下文，原生视觉',
 	'model.muse-spark-1.1.tooltip': 'Muse Spark 1.1，面向 Agentic 编程，1M 上下文，原生视觉支持。',
 	'model.muse-ember-1.1.detail': '高效 Agent 执行，1M 上下文，原生视觉',
@@ -102,14 +98,8 @@ const en: Translations = {
 	'model.1.3.detail': 'Agentic coding, 1M context, native vision',
 	'model.1.3.tooltip':
 		'Muse Spark 1.3 for agentic workflows and coding, 1M context, up to max reasoning.',
-	'model.1.3-contributor.detail': 'Discounted tier, 1M context, native vision',
-	'model.1.3-contributor.tooltip':
-		'Muse Spark 1.3 Contributor tier at discounted pricing; prompts may be used for training.',
 	'model.1.2.detail': 'Agentic coding, 1M context, native vision',
 	'model.1.2.tooltip': 'Muse Spark 1.2 for agentic coding, 1M context, native vision.',
-	'model.1.2-contributor.detail': 'Discounted tier, 1M context, native vision',
-	'model.1.2-contributor.tooltip':
-		'Muse Spark 1.2 Contributor tier at discounted pricing; prompts may be used for training.',
 	'model.muse-spark-1.1.detail': 'Agentic coding, 1M context, native vision',
 	'model.muse-spark-1.1.tooltip': 'Muse Spark 1.1 for agentic coding, 1M context, native vision.',
 	'model.muse-ember-1.1.detail': 'Efficient agent execution, 1M context, native vision',

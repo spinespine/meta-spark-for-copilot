@@ -10,7 +10,6 @@ Adds **Muse Wonder**, **Muse Spark**, and **Muse Ember** models to the Copilot C
 
 - Model `muse-wonder-1.0` (1,048,576-token context) — preview model for frontier coding and long-running agent work; supports `max` reasoning
 - Model `muse-spark-1.3` (1,048,576 context, 131,072 max output) — latest Spark checkpoint, tuned for agentic workflows
-- Model `muse-spark-1.3-contributor` — same checkpoint, heavily discounted Contributor tier
 - Model `muse-spark-1.2` / `muse-spark-1.1` — earlier checkpoints, still supported
 - Model `muse-ember-1.1` (1,048,576 context, 524,288 max output) — efficient execution model for sub-agents, tool calls, routing, and high-volume tasks
 - Model `muse-ember-1.0` — original Ember checkpoint; input over 200K tokens bills at long-context rates
@@ -57,18 +56,11 @@ Muse Spark Standard tier (`muse-spark-1.1`, `muse-spark-1.2`, `muse-spark-1.3`):
 - Rate limits: 3,000 RPM / 4M TPM per team
 - The `max` reasoning effort is available on `muse-spark-1.3` (Standard) only
 
-Muse Spark Contributor tier (`muse-spark-1.2-contributor`, `muse-spark-1.3-contributor`):
-
-- Pricing: $0.10 / 1M input, $0.002 / 1M cached input, $0.20 / 1M output
-- Rate limits: 150 RPM / 3M TPM per team
-- Your prompts and completions may be used to train future Meta models
-
 Muse Ember (`muse-ember-1.1`, `muse-ember-1.0`, Standard mode only):
 
 - Muse Ember 1.1: $0.07 / 1M input, $0.002 / 1M cached input, $0.35 / 1M output; 150 RPM / 3M TPM per team. Meta is currently offering it free through December 15, 2026.
 - Muse Ember 1.0: $0.10 / 1M input, $0.004 / 1M cached input, $0.50 / 1M output up to 200K input tokens; over 200K input tokens, the whole request bills at $0.30 / $0.012 / $1.50. 3,000 RPM / 4M TPM per team.
 - Muse Ember 1.1 has no long-context premium. Both versions support reasoning effort from `minimal` to `max`.
-- Contributor mode is not available for Muse Ember on Model API.
 
 See [Meta pricing and rate limits](https://dev.meta.ai/docs/pricing-rate-limits) and [model availability](https://dev.meta.ai/docs/models).
 
