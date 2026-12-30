@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Fixes
+
+- Removed unavailable Muse Spark Contributor model variants from Model API.
+- Updated Muse Ember 1.1 documentation to the current 3,000 RPM / 4M TPM rate limits and removed an expired free-offer claim.
+- Stopped presenting Muse Ember 1.0's base-rate price as a single fixed picker price; requests over 200K input tokens use Meta's higher long-context rates.
+
 ## 2.3.0
 
 ### Features
@@ -13,7 +21,7 @@
 
 - Additive minor release (2.3.0); all existing model IDs and settings remain unchanged.
 - Muse Ember is Standard mode only; Contributor mode is not available for Ember on Model API.
-- Meta is currently offering `muse-ember-1.1` free through December 15, 2026. The picker shows the standard list price that applies afterward.
+- Meta offered `muse-ember-1.1` free through December 15, 2026; the standard list price applies afterward.
 - Muse Image, Muse Voice Transcribe, SAM, and the open-weight models are not text chat models, so they are not exposed by this provider.
 
 ## 2.2.0

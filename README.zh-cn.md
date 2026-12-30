@@ -32,7 +32,6 @@
 ### 模型选择器中的 Muse Wonder、Muse Spark 与 Muse Ember
 - `muse-wonder-1.0` —— 前沿编程与长程 Agent 任务，1,048,576-token 上下文，支持 `max` 推理（预览版）
 - `muse-spark-1.3` —— 最新检查点，针对 Agentic 工作流调优，编程能力较 1.2 提升
-- `muse-spark-1.3-contributor` —— 同一检查点的贡献者档位，价格大幅优惠（提示词可能用于训练）
 - `muse-spark-1.2` / `muse-spark-1.1` —— 更早检查点，继续支持
 - `muse-ember-1.1` —— 高效执行模型（1,048,576 上下文，524,288 最大输出），适合子 Agent、工具调用、路由与批量任务
 - `muse-ember-1.0` —— 初代 Ember 检查点；输入超过 200K tokens 时按长上下文价格计费
@@ -100,18 +99,11 @@ Agent 模式、工具调用（文件编辑、终端等）、自定义 Instructio
 - 速率限制：3000 RPM / 4M TPM（按团队）
 - `max` 推理强度仅限 `muse-spark-1.3`（标准档）
 
-**Muse Spark 贡献者档位**（`muse-spark-1.2-contributor`、`muse-spark-1.3-contributor`）
-
-- 输入 $0.10 / 1M，缓存输入 $0.002 / 1M，输出 $0.20 / 1M
-- 速率限制：150 RPM / 3M TPM（按团队）
-- 你的提示词与补全内容可能被用于训练未来的 Meta 模型
-
 **Muse Ember**（`muse-ember-1.1`、`muse-ember-1.0`，仅标准模式）
 
-- Muse Ember 1.1：输入 $0.07 / 1M，缓存输入 $0.002 / 1M，输出 $0.35 / 1M；150 RPM / 3M TPM（按团队）。Meta 目前提供免费试用至 2026 年 12 月 15 日。
+- Muse Ember 1.1：输入 $0.07 / 1M，缓存输入 $0.002 / 1M，输出 $0.35 / 1M；3000 RPM / 4M TPM（按团队）。
 - Muse Ember 1.0：输入不超过 200K tokens 时为 $0.10 / $0.004 / $0.50（输入/缓存输入/输出）；超过 200K tokens 时整个请求按长上下文价格 $0.30 / $0.012 / $1.50 计费。3000 RPM / 4M TPM（按团队）。
 - Muse Ember 1.1 无长上下文溢价；两个版本均支持 `minimal` 到 `max` 的推理强度。
-- Model API 不提供 Muse Ember 的贡献者档位。
 
 详见 [Meta 定价与速率限制](https://dev.meta.ai/docs/pricing-rate-limits)及[模型可用性](https://dev.meta.ai/docs/models)。
 

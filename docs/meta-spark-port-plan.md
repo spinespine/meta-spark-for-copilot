@@ -55,7 +55,7 @@ VS Code Chat → `provideLanguageModelChatResponse(messages, options, progress, 
 - Token cost scales with resolution (~1300-1500 tokens for 1280px image).
 
 **Pricing:** $1.25 / 1M input, $0.15 / 1M cached input, $4.25 / 1M output. No long-context premium. Web search $2.50/1k queries.
-**Rate Limits:** Free 60 RPM / 2M TPM, Paid 3000 RPM / 4M TPM, per team. Background submissions 600/min. Headers `x-ratelimit-limit-tokens`, `x-ratelimit-remaining-tokens`, etc. 429 with Retry-After.
+**Rate Limits:** 3,000 RPM / 4M TPM per team for Muse Spark 1.1, 1.2, and 1.3. Background submissions 600/min. Headers `x-ratelimit-limit-tokens`, `x-ratelimit-remaining-tokens`, etc. 429 with Retry-After.
 **Errors:** JSON `{error:{message, type: invalid_request_error|authentication_error|rate_limit_error|server_error|billing_error, param, code: invalid_api_key|model_not_found|file_not_found|rate_limit_exceeded|server_shutting_down|payload_too_large|gateway_timeout|content_policy_violation}}`. 404 on unknown path returns empty body. Streaming errors via `response.failed` or `error` SSE events.
 **Prompt Caching:** Automatic prefix caching, no flag needed. Usage reports `prompt_tokens_details.cached_tokens` (chat) or `input_tokens_details.cached_tokens` (responses). Optional `prompt_cache_key` stable string to improve hit rate, `prompt_cache_retention: in_memory|24h` on Responses.
 **Other:** `max_completion_tokens` (or deprecated `max_tokens`) shares context window with input. `temperature` default 1.0, `top_p` default 1.0 – tuned to defaults, prefer clearer instructions over lowering temp. `seed` best-effort deterministic.
